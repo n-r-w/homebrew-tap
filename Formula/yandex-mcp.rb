@@ -5,20 +5,20 @@
 class YandexMcp < Formula
   desc ""
   homepage ""
-  version "1.3.0"
+  version "1.3.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/n-r-w/yandex-mcp/releases/download/v1.3.0/yandex-mcp-1.3.0-darwin-amd64.tar.gz"
-      sha256 "e207b33321665d49e9bad7347743cc9565e41f5a06fe4dc4863e06eaa6ea67f5"
+      url "https://github.com/n-r-w/yandex-mcp/releases/download/v1.3.1/yandex-mcp-1.3.1-darwin-amd64.tar.gz"
+      sha256 "f22aa7b6131e1e1a18452901ff69a6da40c2b3c5ccb69c48cb85d31574cf32ef"
 
       def install
         bin.install "yandex-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/n-r-w/yandex-mcp/releases/download/v1.3.0/yandex-mcp-1.3.0-darwin-arm64.tar.gz"
-      sha256 "456644fee5623ac1d00a5489bf7f9f2b225545c8a1ce94940bcce0755280149f"
+      url "https://github.com/n-r-w/yandex-mcp/releases/download/v1.3.1/yandex-mcp-1.3.1-darwin-arm64.tar.gz"
+      sha256 "bebfe8bc5f9cd98bfc8420c32f34336aa785e94b6cd4cea770c80f1c33056768"
 
       def install
         bin.install "yandex-mcp"
@@ -28,15 +28,15 @@ class YandexMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/n-r-w/yandex-mcp/releases/download/v1.3.0/yandex-mcp-1.3.0-linux-amd64.tar.gz"
-      sha256 "cc859048f74420a1627887b40208e21cefed60df731793ed0906173b7d9db7f9"
+      url "https://github.com/n-r-w/yandex-mcp/releases/download/v1.3.1/yandex-mcp-1.3.1-linux-amd64.tar.gz"
+      sha256 "fd2e650c884cb1f3fe5c88c3de9c18cb35f07c6c75aaf6b72903191bedb315eb"
       def install
         bin.install "yandex-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/n-r-w/yandex-mcp/releases/download/v1.3.0/yandex-mcp-1.3.0-linux-arm64.tar.gz"
-      sha256 "a07862f2566b7a30e1621325e48baec4230ca9f3ddc412892cdd8663df9ffbce"
+      url "https://github.com/n-r-w/yandex-mcp/releases/download/v1.3.1/yandex-mcp-1.3.1-linux-arm64.tar.gz"
+      sha256 "0048b9c8e386bfe79895857e7d9b2fa2d05b465e84409e6a4820adfe08fa0582"
       def install
         bin.install "yandex-mcp"
       end
