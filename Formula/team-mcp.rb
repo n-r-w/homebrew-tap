@@ -5,20 +5,20 @@
 class TeamMcp < Formula
   desc ""
   homepage ""
-  version "1.4.0"
+  version "1.4.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/n-r-w/team-mcp/releases/download/v1.4.0/team-mcp-1.4.0-darwin-amd64.tar.gz"
-      sha256 "19bce90a6bf454b07119f4e2bf89d204e396c3481732a1aa5157de52e943056f"
+      url "https://github.com/n-r-w/team-mcp/releases/download/v1.4.1/team-mcp-1.4.1-darwin-amd64.tar.gz"
+      sha256 "fb5dc7494cc0e252f21d7dbe665d46a53375d446e36dbc577a52f2671400679d"
 
       def install
         bin.install "team-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/n-r-w/team-mcp/releases/download/v1.4.0/team-mcp-1.4.0-darwin-arm64.tar.gz"
-      sha256 "13621d44e6baca891cb649d990e2d473fbbddd2fc9c5a1b0519277090df95f11"
+      url "https://github.com/n-r-w/team-mcp/releases/download/v1.4.1/team-mcp-1.4.1-darwin-arm64.tar.gz"
+      sha256 "44161ddba39e1422a3b275b8b4ae1ebf6942e82af348246c55bebb9de1d2aee1"
 
       def install
         bin.install "team-mcp"
@@ -28,15 +28,15 @@ class TeamMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/n-r-w/team-mcp/releases/download/v1.4.0/team-mcp-1.4.0-linux-amd64.tar.gz"
-      sha256 "211b9d7a11210fcff52dd9d67fe47b1cc5025bab83914e4281f82422fc822a97"
+      url "https://github.com/n-r-w/team-mcp/releases/download/v1.4.1/team-mcp-1.4.1-linux-amd64.tar.gz"
+      sha256 "9a92d21ad198f1e8b0d89a79a1e0ed2f7bdaae59ab68bede13cb2002b99d6bee"
       def install
         bin.install "team-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/n-r-w/team-mcp/releases/download/v1.4.0/team-mcp-1.4.0-linux-arm64.tar.gz"
-      sha256 "4236079eccb8d147dce9cc0aacbbd4b1aa2b6ff8b2c24220c5db509ea4ce987d"
+      url "https://github.com/n-r-w/team-mcp/releases/download/v1.4.1/team-mcp-1.4.1-linux-arm64.tar.gz"
+      sha256 "f80638bb30be388ef2f2c7fa0ed561dc5085772976bdb8d351d64295e753f48f"
       def install
         bin.install "team-mcp"
       end
