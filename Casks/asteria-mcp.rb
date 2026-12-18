@@ -3,7 +3,7 @@ cask "asteria-mcp" do
   name "asteria-mcp"
   desc "MCP server for symbolic code search over multiple language servers."
   homepage "https://github.com/n-r-w/asteria"
-  version "1.1.1"
+  version "1.1.2"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "asteria-mcp" do
   on_macos do
     on_intel do
       url "https://github.com/n-r-w/asteria/releases/download/v#{version}/asteria-#{version}-darwin-amd64.tar.gz"
-      sha256 "b690c5c8e7e0fca8748c71e4e445daf934dc5c2aa5cacb7d18ad5d360d9a71af"
+      sha256 "28fb690deef5495797d61f6c0d53b3f6a822ad6e1d6fea9c9bd965ca6f04b5c6"
     end
     on_arm do
       url "https://github.com/n-r-w/asteria/releases/download/v#{version}/asteria-#{version}-darwin-arm64.tar.gz"
-      sha256 "97faa1561083d6fe164aa427763b03752ac30427e9e456dfcddd4da946ea7352"
+      sha256 "35312506180a185ae6d739a8812813b7d1ffee69f2ff781d11a505ef16bdb61f"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/n-r-w/asteria/releases/download/v#{version}/asteria-#{version}-linux-amd64.tar.gz"
-      sha256 "debf540331ebb9f3a18e97d4bec73f3ff5a6cf76f0a420e7db20807ef943b97b"
+      sha256 "ec0ddb42e8442262b7619f8f6869345c9474b8f4574ea9ef094427cf98b3255c"
     end
     on_arm do
       url "https://github.com/n-r-w/asteria/releases/download/v#{version}/asteria-#{version}-linux-arm64.tar.gz"
-      sha256 "4ad98fa047369d087d5e6b9049a620b944ab973213e45b0449f9cd52b45dc909"
+      sha256 "f6c6c721497cc76f0596edb4c9a11c67ab3d28e3a7fdd71613ca62fbf1ed4696"
     end
   end
 
